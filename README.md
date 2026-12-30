@@ -1,3 +1,9 @@
+![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)
+
+**AIxHuman Mixed** · decisión: humana · implementación: asistida
+Herramientas: Big Pickle (GLM4.2) + DeepSeek V4 Flash/Pro ·
+OpenCode (Anomaly) · servido por un humano.
+
 # R.E.A.C.T.O.R
 
 <!--toc:start-->
